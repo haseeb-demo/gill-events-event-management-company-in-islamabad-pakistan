@@ -1,0 +1,9 @@
+# /Gill Events ( Event management company in Islamabad Pakistan )/
+
+Canonical Origin: https://haseeb-demo.github.io/gill-events-event-management-company-in-islamabad-pakistan
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/gill-events-event-management-company-in-islamabad-pakistan/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/gill-events-event-management-company-in-islamabad-pakistan/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/gill-events-event-management-company-in-islamabad-pakistan/robots.txt): Crawler rules and permissions.
